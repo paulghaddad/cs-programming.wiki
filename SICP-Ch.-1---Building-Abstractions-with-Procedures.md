@@ -1,6 +1,6 @@
-* [The Elements of Programming](#overview)
-* [Conditional Expressions and Predicates](#conditional-expressions-and-predicates)
-* [Example: Square Roots by Newton's Method]()
+* [The Elements of Programming](#the-elements-of-programming)
+  * [Conditional Expressions and Predicates](#conditional-expressions-and-predicates)
+  * [Example: Square Roots by Newton's Method]()
 
 ***
 
