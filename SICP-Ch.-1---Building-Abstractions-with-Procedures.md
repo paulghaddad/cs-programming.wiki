@@ -1,5 +1,5 @@
 * [The Elements of Programming](#overview)
-* [Functions](#functions)
+* [Conditional Expressions and Predicates](#functions)
 
 ***
 
@@ -128,3 +128,5 @@ Pure functions are restricted in that they cannot have side effects or change be
 A **statement** is an instruction that the Python interpreter can execute, such as `while` statements, `for` statements, `if` statements, and `import` statements.
 
 An **expression** is a combination of values, variables, operators, and calls to functions. Expressions need to be evaluated. If you ask Python to print an expression, the interpreter evaluates the expression and displays the result. The _evaluation_ of an expression produces a value, which is why expressions can appear on the right hand side of assignment statements
+
+## Conditional Expressions and Predicates
