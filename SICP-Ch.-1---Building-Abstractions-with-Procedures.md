@@ -1,7 +1,7 @@
 * [The Elements of Programming](#the-elements-of-programming)
   * [Conditional Expressions and Predicates](#conditional-expressions-and-predicates)
   * [Example: Square Roots by Newton's Method](#conditional-expressions-and-predicates)
-  * [Procedures as Black-Box Abstractions]()
+  * [Procedures as Black-Box Abstractions](#procedures-as-black-box-abstractions)
 
 ***
 
