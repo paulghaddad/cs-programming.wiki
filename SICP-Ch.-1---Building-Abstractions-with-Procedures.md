@@ -135,4 +135,4 @@ An **expression** is a combination of values, variables, operators, and calls to
 
 ## Procedures as Black-Box Abstractions
 
-Abstraction is taking smaller chunks, bringing them together into a whole, and treating it all as a black box.
+Abstraction is taking smaller chunks, bringing them together into a whole, and treating it all as a black box. An abstraction is built on top of something else.
