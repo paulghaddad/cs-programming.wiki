@@ -48,7 +48,31 @@ Example:
 (not (e))
 ```
 
-## Printing a session transcript with a trace
+### Lambda
+
+`lambda` is used to create procedures in the same way as `define`, except no name is specified for the procedure:
+
+```
+(lambda ((formal parameters)) (body))
+
+(lambda (x) (+ x 4))
+```
+
+The only difference is that the procedure has not been associated with any name in the environment. In fact, they are equivalent:
+
+```
+(define (plus4 x) (+ x 4)) ~ (define plus4 (lambda (x) (+ x 4)))
+```
+
+And a `lambda` is used anywhere a defined procedure can be used:
+
+```
+(plus4 4) ~ ((lambda (x) (+ x 4)) 4)
+```
+
+## Debugging
+
+### Printing a session transcript with a trace
 
 ```
 (transcript-on "lab1")
