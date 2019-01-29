@@ -99,7 +99,9 @@ A `let` expression is simply syntactic sugar for the underlying `lambda` applica
      (body))
 ```
 
+Furthermore, the scope diagrams below make it clear that the values of the bound variables are calculated _outside_ the scope of the variables themselves (the body of the `let`).
 
+![Scope Diagrams](https://github.com/paulghaddad/cs-programming/blob/master/etc/scope-diagrams.png)
 
 ## Debugging
 
