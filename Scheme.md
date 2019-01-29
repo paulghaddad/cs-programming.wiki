@@ -99,6 +99,8 @@ A `let` expression is simply syntactic sugar for the underlying `lambda` applica
      (body))
 ```
 
+
+
 ## Debugging
 
 ### Printing a session transcript with a trace
