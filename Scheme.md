@@ -48,7 +48,7 @@ Example:
 (not (e))
 ```
 
-### Lambda
+### `lambda`
 
 `lambda` is used to create procedures in the same way as `define`, except no name is specified for the procedure:
 
@@ -68,6 +68,35 @@ And a `lambda` is used anywhere a defined procedure can be used:
 
 ```
 (plus4 4) ~ ((lambda (x) (+ x 4)) 4)
+```
+
+### `let`
+
+Another use of `lambda` is in creating local variables in procedures.
+
+```
+(let (((var1) (exp1)) # (var1) have the value (exp1), etc, in the body
+      ((var2) (exp2))
+      ...
+      ((varn) (expn)))
+     (body))
+```
+
+A `let` expression is simply syntactic sugar for the underlying `lambda` application:
+
+```
+((lambda ((var1)...(varn))
+    (body))
+ (exp1)
+ ...
+ (expn))
+
+~
+
+(let (((var1) (exp1))
+      ...
+      ((varn) (expn)))
+     (body))
 ```
 
 ## Debugging
