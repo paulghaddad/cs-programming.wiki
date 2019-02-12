@@ -1,5 +1,6 @@
-* [The Elements of Programming](#the-elements-of-programming)
-* [Formulating Abstractions with Higher-Order Procedures](#13-formulating-abstractions-with-higher-order-procedures)
+Chapter 1: Building Abstractions with Procedures
+* [1.1: The Elements of Programming](#the-elements-of-programming)
+* [1.3: Formulating Abstractions with Higher-Order Procedures](#13-formulating-abstractions-with-higher-order-procedures)
 
 ***
 
