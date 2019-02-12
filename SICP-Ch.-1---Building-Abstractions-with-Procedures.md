@@ -1,4 +1,5 @@
 * [The Elements of Programming](#the-elements-of-programming)
+* [Formulating Abstractions with Higher-Order Procedures]()
 
 ***
 
@@ -44,3 +45,6 @@ This course is about mastering complexity:
 
 ## 1.1.8 Procedures as Black Box Abstractions
 * Variables to a procedure are locally scoped to its body
+
+# 1.3 Formulating Abstractions with Higher-Order Procedures
+
