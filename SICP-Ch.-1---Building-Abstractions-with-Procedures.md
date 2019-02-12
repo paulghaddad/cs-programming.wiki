@@ -1,5 +1,5 @@
 * [The Elements of Programming](#the-elements-of-programming)
-* [Formulating Abstractions with Higher-Order Procedures]()
+* [Formulating Abstractions with Higher-Order Procedures](#13-formulating-abstractions-with-higher-order-procedures)
 
 ***
 
@@ -47,4 +47,34 @@ This course is about mastering complexity:
 * Variables to a procedure are locally scoped to its body
 
 # 1.3 Formulating Abstractions with Higher-Order Procedures
+
+**My Summary**
+
+This section is all about using procedures to build higher-levels of abstraction. Higher-order procedures are those that either accept a function as an argument or return a function. What this allows us to do is better create abstractions. For example, you can create separate functions for calculating the areas of shapes. But by generalizing the pattern and realizing the only difference in the calculations is the constant you multiply by, you can create a single function that calculates any shape. One level higher is realizing the difference in a pattern is a function. For example, a function that calculates the sum of a series is similar, whether the terms are simply added or squared before they're added. But realizing the _difference_ in the pattern is a function, you can create a higher-order procedure that takes in a function and sums _any_ series.
+
+This technique of building abstractions was the most important concept of this section, but we also extended the discussion of higher-order procedures to those that return functions themselves. The derivative is a great example of this, as are functions that compose other functions.
+
+The overall concept was treating procedures/functions as first class objects:
+  * They may be named variables
+  * They may be passed as arguments to procedures
+  * They may be returned as the results of procedures
+  * They may be included in data structures
+  * They may be unnamed
+
+As a programmer, it is essential to build procedures at the right level of abstraction. It is often useful to create specific procedures to solve problems, such as calculating a sum of a series, but only in making the pattern more easily recognizable. Once you see the pattern, abstract the pattern into higher-order procedures. And be on the look-out for even higher-level abstractions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
