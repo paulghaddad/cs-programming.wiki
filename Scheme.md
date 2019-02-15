@@ -111,7 +111,7 @@ Furthermore, the scope diagrams below make it clear that the values of the bound
 (transcript-on "lab1")
 (load "pigl.scm")
 (pigl ’scheme)
-(trace pigl)
+(trace pigl) ;;; you can specify which procedures to trace
 (pigl ’scheme)
 (transcript-off)
 (exit)
