@@ -119,6 +119,19 @@ Furthermore, the scope diagrams below make it clear that the values of the bound
 
 After the above commands, you'll find a file, `lab1`, with the transcript.
 
+## Pairs
+
+```
+;;; Construct a pair
+(define x (cons 1 2))`
+
+;;; Extract first part of a pair
+(car x) ;;; 1
+
+;;; Extract second part of a pair
+(cdr x) ;;; 2 
+```
+
 ## Lists
 
 Three constructors:
@@ -137,7 +150,7 @@ This seems very straightforward, but in practice it’s not the most useful cons
   (list x y z))
 ```
 
-* `Cons`: adds one new element at the front of an existing list:
+* `cons`: adds one new element at the front of an existing list:
 
 ```
 > (cons ’(new element) ’(the old list))
